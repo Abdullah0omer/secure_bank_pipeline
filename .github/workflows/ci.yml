@@ -13,6 +13,13 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build image
         run: docker build -t bank-app .
+      - name: Scan image
+        uses: aquasecurity/trivy-action@57a97c7d44e6e34358ac38b3e15a2f6a92f25e04 # v0.35.0
+        with:
+          image-ref: bank-app
+          severity: HIGH,CRITICAL
+          ignore-unfixed: true
+          exit-code: '1'
       - name: Test app
         run: |
           docker run -d -p 8000:8000 bank-app
