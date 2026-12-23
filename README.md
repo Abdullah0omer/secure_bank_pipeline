@@ -24,4 +24,5 @@ Adding urllib3 1.26.4 makes the scan fail; removing it makes the pipeline pass.
 No authentication, no database, no deployment stage yet.
 
 ## Monitoring
-The app exposes /metrics; Prometheus scrapes it and Grafana shows request rate, error rate, p95 latency and transfer results.<img width="1366" height="768" alt="g4" src="https://github.com/user-attachments/assets/22ee538c-a601-4849-b91d-a99f16f5e5b5" />
+The app exposes /metrics; Prometheus scrapes it and Grafana shows request rate, error rate, p95 latency and transfer results.<img width="1107" height="572" alt="g4" src="https://github.com/user-attachments/assets/d28a31f4-a1ba-4a29-9a73-93cd258a26e7" />
+
