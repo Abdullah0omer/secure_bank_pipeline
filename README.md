@@ -7,7 +7,7 @@ All data is fake.
 Push -> Build Docker image -> Trivy scan -> Smoke test
 
 ## Tools
-Python (Flask), Docker, GitHub Actions, Trivy
+Python (Flask), Docker, GitHub Actions, Trivy , Prometheus , Grafana 
 
 ## Security practices
 - The container runs as a non-root user
@@ -22,3 +22,6 @@ Adding urllib3 1.26.4 makes the scan fail; removing it makes the pipeline pass.
 
 ## Limitations
 No authentication, no database, no deployment stage yet.
+
+## Monitoring
+The app exposes /metrics; Prometheus scrapes it and Grafana shows request rate, error rate, p95 latency and transfer results.<img width="1366" height="768" alt="g4" src="https://github.com/user-attachments/assets/22ee538c-a601-4849-b91d-a99f16f5e5b5" />
